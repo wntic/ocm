@@ -24,6 +24,7 @@ loader/                installed into the user's opencode config
   ui.js                  the TUI plugin     -> ~/.config/opencode/ocm/
 schema/                JSON Schema for marketplace.json and plugin.json
 template/              a working example marketplace
+examples/ocm-demo/     the demo marketplace the README installs, by its tree url
 test/                  harness.mjs plus one <area>.test.mjs per behaviour area
 scripts/               dev tooling: check.sh, oc-probe.sh
 .work/briefs/          the briefs being implemented (untracked)

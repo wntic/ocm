@@ -14,11 +14,11 @@ config — so they work in **every project** and stay current with one
 ![ocm demo](https://raw.githubusercontent.com/wntic/ocm/main/docs/demo.gif)
 
 **Try it in 30 seconds** with the example marketplace,
-[wntic/ocm-demo](https://github.com/wntic/ocm-demo):
+[examples/ocm-demo](https://github.com/wntic/ocm/tree/main/examples/ocm-demo):
 
 ```bash
 npm install -g @wntic/ocm
-ocm add https://github.com/wntic/ocm-demo
+ocm add https://github.com/wntic/ocm/tree/main/examples/ocm-demo
 # restart opencode, then type /ocm — or /git-kit:commit
 ```
 
@@ -38,8 +38,8 @@ plugins from npm. What it does not have is a way to *distribute* them:
 | Asks before running a plugin's code | — | — | — | ✓ |
 | Your own files are never overwritten | — | — | — | ✓ |
 
-A marketplace is just a git repository — start your own from the
-[ocm-demo template](https://github.com/new?template_name=ocm-demo&template_owner=wntic)
+A marketplace is just a git repository — start your own from a copy of
+[examples/ocm-demo](https://github.com/wntic/ocm/tree/main/examples/ocm-demo)
 and see [Write a marketplace](https://github.com/wntic/ocm/blob/main/docs/authoring.md).
 
 ## Install
@@ -63,12 +63,12 @@ git and [opencode](https://opencode.ai).
 
 ## Quickstart
 
-A session against the public demo marketplace,
-[github.com/wntic/ocm-demo](https://github.com/wntic/ocm-demo) — three small
+A session against the example marketplace,
+[examples/ocm-demo](https://github.com/wntic/ocm/tree/main/examples/ocm-demo) — three small
 plugins for git, review and docs work:
 
 ```bash
-ocm add https://github.com/wntic/ocm-demo
+ocm add https://github.com/wntic/ocm/tree/main/examples/ocm-demo
 ocm list
 ```
 

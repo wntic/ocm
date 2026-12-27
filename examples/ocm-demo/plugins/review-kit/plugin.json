@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "review-kit",
+  "version": "1.0.0",
+  "description": "A code-review agent and the checklist it follows",
+  "extensions": { "dev.wntic.ocm": { "category": "review", "tags": ["review", "quality"] } }
+}

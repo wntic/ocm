@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "git-kit",
+  "version": "1.0.0",
+  "description": "Commit messages and pull requests, written for you",
+  "extensions": { "dev.wntic.ocm": { "category": "git", "tags": ["git", "commits"] } }
+}
