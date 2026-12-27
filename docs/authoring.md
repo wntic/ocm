@@ -2,8 +2,8 @@
 
 How to structure a marketplace repository: the layout, the manifests, and
 what each component kind must contain. A worked example lives at
-[github.com/wntic/ocm-demo](https://github.com/wntic/ocm-demo) — a small
-marketplace with three plugins; clone it and adapt it.
+[examples/ocm-demo/](../examples/ocm-demo/) — a small
+marketplace with three plugins; copy it and adapt it.
 
 ## Marketplace repository format
 

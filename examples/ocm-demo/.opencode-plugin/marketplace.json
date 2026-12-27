@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/wntic/ocm/main/schema/marketplace-v1.json",
+  "name": "ocm-demo",
+  "description": "A small example marketplace for ocm: git, review and docs helpers for opencode",
+  "plugins": [
+    { "name": "git-kit", "source": "./plugins/git-kit", "description": "Commit messages and pull requests, written for you" },
+    { "name": "review-kit", "source": "./plugins/review-kit", "description": "A code-review agent and the checklist it follows" },
+    { "name": "docs-kit", "source": "./plugins/docs-kit", "description": "Keep the README and the changelog current" }
+  ]
+}
